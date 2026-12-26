@@ -1,0 +1,27 @@
+{
+  "name": "イチネンカン｜1年のふりかえりスライド",
+  "short_name": "イチネンカン",
+  "description": "出来事を記録：日付・見出し・ひとこと・写真（何枚でも、端末の中で小さくして保存）・種類（行事・授業・学級・季節・名言）。月ごとの年表で見返せます。スライドショー：表紙（クラス名・年度・題）→ 月の区切り → 出来事ごとに写真をいっぱいに表示",
+  "id": "/ichinenkan/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#7c3aed",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
